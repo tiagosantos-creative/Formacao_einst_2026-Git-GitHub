@@ -5,6 +5,7 @@
 - 200 g de farinha
 - 3 ovos
 - 100 g de chocolate
+- 150 g de açúcar
 
 ## Preparação
 
