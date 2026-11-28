@@ -6,6 +6,7 @@
 - 3 ovos
 - 100 g de chocolate
 - 150 g de açúcar
+- 100 g de manteiga
 
 ## Preparação
 
