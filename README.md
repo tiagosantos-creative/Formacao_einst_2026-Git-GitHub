@@ -10,7 +10,7 @@ Contém apenas os exercícios e as notas que produzi em cada sessão. Os materia
 |---|---|---|---|
 | `sessao-01/` | Sessão 1 | 21-11-2026 | Controlo de versões; instalação e configuração do Git |
 | `sessao-02/` | Sessão 2 | 28-11-2026 | Utilização básica de Git e GitHub workflows |
-| `sessao-03/` | Sessão 3 | 05-12-2026 | A definir |
+| `sessao-03/` | Sessão 3 | 05-12-2026 | GitHub workflows (continuação); permissões e configuração avançada de repositórios |
 | `sessao-04/` | Sessão 4 | 12-12-2026 | A definir |
 | `sessao-05/` | Sessão 5 | 19-12-2026 | A definir |
 | `sessao-06/` | Sessão 6 | 02-01-2027 | A definir |
